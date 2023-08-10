@@ -18,8 +18,9 @@ Then install pytorch using
 `cd mmpose`
 `pip install -r requirements.txt`
 `pip install -v -e .`
-"-v" means verbose, or more output
-"-e" means installing a project in editable mode,
+
+-v means verbose, or more output
+-e means installing a project in editable mode,
 thus any local modifications made to the code will take effect without reinstallation.
 
 
@@ -28,4 +29,5 @@ thus any local modifications made to the code will take effect without reinstall
 test installation
 `mim download mmpose --config td-hm_hrnet-w48_8xb32-210e_coco-256x192  --dest .`
 
+`python demo/image_demo.py tests/data/coco/000000000785.jpg td-hm_hrnet-w48_8xb32-210e_coco-256x192.py td-hm_hrnet-w48_8xb32-210e_coco-256x192-0e67c616_20220913.pth --out-file vis_results.jpg --draw-heatmap`
 
