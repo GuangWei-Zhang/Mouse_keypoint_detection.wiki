@@ -14,3 +14,18 @@ Then install pytorch using
 `mim install mmengine`
 `mim install "mmcv>=2.0.1"`
 
+`git clone https://github.com/open-mmlab/mmpose.git`
+`cd mmpose`
+`pip install -r requirements.txt`
+`pip install -v -e .`
+# "-v" means verbose, or more output
+# "-e" means installing a project in editable mode,
+# thus any local modifications made to the code will take effect without reinstallation.
+
+
+`mim install "mmpose>=1.1.0"`
+
+test installation
+`mim download mmpose --config td-hm_hrnet-w48_8xb32-210e_coco-256x192  --dest .`
+
+
