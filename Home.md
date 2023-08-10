@@ -18,9 +18,9 @@ Then install pytorch using
 `cd mmpose`
 `pip install -r requirements.txt`
 `pip install -v -e .`
-# "-v" means verbose, or more output
-# "-e" means installing a project in editable mode,
-# thus any local modifications made to the code will take effect without reinstallation.
+"-v" means verbose, or more output
+"-e" means installing a project in editable mode,
+thus any local modifications made to the code will take effect without reinstallation.
 
 
 `mim install "mmpose>=1.1.0"`
