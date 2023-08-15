@@ -1,4 +1,4 @@
-If you want to continue training based on the previous one, need to include 
+If you want to continue training based on the previous one, need to include the following in the configuration file
 ```
 resume = True 
 load_from = 'PATH/TO/file.pth' 
